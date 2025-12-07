@@ -1,0 +1,15 @@
+C:\Users\Alexandre\Documents\Faculdade\grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net10.0\MatrizGrafo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alexandre\Documents\Faculdade\grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net10.0\MatrizGrafo.AssemblyInfoInputs.cache
+C:\Users\Alexandre\Documents\Faculdade\grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net10.0\MatrizGrafo.AssemblyInfo.cs
+C:\Users\Alexandre\Documents\Faculdade\grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net10.0\MatrizGrafo.csproj.CoreCompileInputs.cache
+C:\Users\Alexandre\Documents\Faculdade\grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net10.0\MatrizGrafo.sourcelink.json
+C:\Users\Alexandre\Documents\Faculdade\grafos\MatrizGrafoAdjacenciaAtividade\bin\Debug\net10.0\MatrizGrafo.exe
+C:\Users\Alexandre\Documents\Faculdade\grafos\MatrizGrafoAdjacenciaAtividade\bin\Debug\net10.0\MatrizGrafo.deps.json
+C:\Users\Alexandre\Documents\Faculdade\grafos\MatrizGrafoAdjacenciaAtividade\bin\Debug\net10.0\MatrizGrafo.runtimeconfig.json
+C:\Users\Alexandre\Documents\Faculdade\grafos\MatrizGrafoAdjacenciaAtividade\bin\Debug\net10.0\MatrizGrafo.dll
+C:\Users\Alexandre\Documents\Faculdade\grafos\MatrizGrafoAdjacenciaAtividade\bin\Debug\net10.0\MatrizGrafo.pdb
+C:\Users\Alexandre\Documents\Faculdade\grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net10.0\MatrizGrafo.dll
+C:\Users\Alexandre\Documents\Faculdade\grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net10.0\refint\MatrizGrafo.dll
+C:\Users\Alexandre\Documents\Faculdade\grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net10.0\MatrizGrafo.pdb
+C:\Users\Alexandre\Documents\Faculdade\grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net10.0\MatrizGrafo.genruntimeconfig.cache
+C:\Users\Alexandre\Documents\Faculdade\grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net10.0\ref\MatrizGrafo.dll
